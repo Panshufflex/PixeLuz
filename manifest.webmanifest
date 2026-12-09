@@ -1,0 +1,30 @@
+{
+ "name": "PixelLuz",
+ "short_name": "PixelLuz",
+ "description": "Control de tiras LED RGBIC (ZENGGE, MR Star, LED LAMP)",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#0d0f14",
+ "theme_color": "#0d0f14",
+ "lang": "es",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
